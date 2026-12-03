@@ -5,21 +5,21 @@
 class Ctty < Formula
   desc "A lightweight terminal connection manager for SSH, serial, and SFTP"
   homepage "https://github.com/zsuroy/ctty"
-  version "1.4.2"
+  version "1.4.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/zsuroy/ctty/releases/download/v1.4.2/ctty_Darwin_x86_64.tar.gz"
-      sha256 "f77b3aabd8fe1499429a21bffa6db4d861361311109238fa85ab963a36c14cbe"
+      url "https://github.com/zsuroy/ctty/releases/download/v1.4.3/ctty_Darwin_x86_64.tar.gz"
+      sha256 "b4aeeb9c612d1ff03188c77434269040715c882427aaa4619048d8666f8eae3a"
 
       define_method(:install) do
         bin.install "ctty"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/zsuroy/ctty/releases/download/v1.4.2/ctty_Darwin_arm64.tar.gz"
-      sha256 "5ccf9c2d46574b631afff509331c94159681a678d277b42029f9707133761605"
+      url "https://github.com/zsuroy/ctty/releases/download/v1.4.3/ctty_Darwin_arm64.tar.gz"
+      sha256 "4ef407eee0b472ebaa82d5aae9175361ec06b64d0e991a2921437bbbb20ab39d"
 
       define_method(:install) do
         bin.install "ctty"
@@ -29,22 +29,22 @@ class Ctty < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/zsuroy/ctty/releases/download/v1.4.2/ctty_Linux_x86_64.tar.gz"
-      sha256 "203f74de2d16ef6600bc76a28a3294b3b9dd3641e57794ac1debd4dcc2c9da89"
+      url "https://github.com/zsuroy/ctty/releases/download/v1.4.3/ctty_Linux_x86_64.tar.gz"
+      sha256 "948f7375c7f6523186e0a52fb6d02ea428ac8179ff8cb095f9b82413457378f1"
       define_method(:install) do
         bin.install "ctty"
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/zsuroy/ctty/releases/download/v1.4.2/ctty_Linux_armv6.tar.gz"
-      sha256 "5b4570ac7e1851fc2f1a0601f654c073e78836f4dfe7d332fd27305a8c046799"
+      url "https://github.com/zsuroy/ctty/releases/download/v1.4.3/ctty_Linux_armv6.tar.gz"
+      sha256 "1ed5db2c0db366206c4e1d5f515c6850a1f3d18aeb9b5c94d2e85c3ac37427e5"
       define_method(:install) do
         bin.install "ctty"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/zsuroy/ctty/releases/download/v1.4.2/ctty_Linux_arm64.tar.gz"
-      sha256 "d67d787d9ddd7344a689b3bede169bac5e87a768666e2ccbd7ae3d6a502f7a93"
+      url "https://github.com/zsuroy/ctty/releases/download/v1.4.3/ctty_Linux_arm64.tar.gz"
+      sha256 "839fc1ae7015d03fdb45b606c6ea245d8dc3505c94774cc49527f827eef6efb1"
       define_method(:install) do
         bin.install "ctty"
       end
